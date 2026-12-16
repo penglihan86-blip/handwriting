@@ -1,0 +1,20 @@
+{
+  "size": [
+    2480,
+    3508
+  ],
+  "line_spacing": 56,
+  "top_margin": 280,
+  "left_margin": 280,
+  "right_margin": 240,
+  "bottom_margin": 260,
+  "style": "grid",
+  "font_size": 56,
+  "word_spacing": 0,
+  "first_line_y": 280,
+  "cell": 56,
+  "recommended": {
+    "font_size": 48,
+    "word_spacing": 8
+  }
+}

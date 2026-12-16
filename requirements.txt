@@ -1,0 +1,18 @@
+# —— 直接依赖 ——
+# 安装请使用 pip install --no-deps -r requirements.lock.txt（包含传递依赖）。
+# 拍摄与纸面效果另见 requirements-effects.txt。
+handright==8.0.0        # 渲染引擎（官方 PyPI 包，BSD-3-Clause）
+pillow==11.3.0          # 图像读写 / 字体 / PDF 合成
+python-docx==1.2.0      # .docx 提取
+pypdf==7.0.0            # .pdf 文字提取
+#
+# 关于 Pillow 的版本（重要，别随手降级）
+# ------------------------------------------------------------------
+# handright 8.0.0 的 METADATA 写的是 pillow>=8.3.2,<10。在 Python 3.12 上按这条
+# 约束会装到 pillow 9.5.0，而 9.5.0 的 cp312 wheel 一旦渲染 CJK 字形就直接
+# 段错误（0xC0000005 访问冲突，见 REPORT.md「环境适配」一节）。
+# 所以这里固定 Pillow 11.3.0，并在 scripts/render.py 里给 handright 补一个
+# font.getsize() 等价 shim（Pillow >= 10 删掉了这个 API）。
+#
+# pdfplumber 没装：pypdf 对本文档链路里的中文 PDF 提取够用；只有遇到
+# 排版复杂的 PDF（多栏、表格、扫描件）时才值得再补 pdfplumber。

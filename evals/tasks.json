@@ -1,0 +1,76 @@
+{
+  "_comment": "evals 任务集。每个任务跑一次 render.py，按 metrics 评分。阈值见 run_evals.py THRESHOLDS。",
+  "tasks": [
+    {
+      "id": "text__basic",
+      "title": "短中文 · A4 横线 · 1 页",
+      "text": "手写测试。今天要把这份笔记整理好，明天交上去。字迹要自然，不能太整齐，也不能太乱。",
+      "paper": "papers/a4_lined.json",
+      "font": "fonts/JasonHandwriting8.ttf",
+      "fallback": "fonts/LXGWWenKai-Regular.ttf",
+      "seed": 11,
+      "metrics": ["render_ok", "line_deviation", "missing_rate", "pages"],
+      "expect_pages": 1
+    },
+    {
+      "id": "text__long_paging",
+      "title": "长文分页 · 页数估算误差",
+      "text": "热力学第二定律说明孤立体系的熵不会减少。这一条看似简单，实际把可逆与不可逆、过程方向、功热转换的限制全都串了起来。写作业时要先说清体系与环境的分界，再谈状态函数的变化，最后才讨论过程是否可逆。中间任何一步跳过，结论就站不住。\n下面把常用关系再列一遍：dU=TdS-pdV，dH=TdS+Vdp，dA=-SdT-pdV，dG=-SdT+Vdp。四个式子互相等价，选哪个取决于你手上给的是哪两个独立变量。实验室里最常控制的是温度和压力，所以 dG 用得最多。工程上还关心功和热的符号约定：体系对外做功取正，环境对体系做功取负。约定写错一个符号，整道题就翻车。\n再补一句关于理想气体的：等温可逆膨胀做的功最大，绝热可逆膨胀降温最快，节流过程焓不变但熵增加，这些结论都能从基本方程推出来，不用死记。",
+      "paper": "papers/a4_lined.json",
+      "font": "fonts/JasonHandwriting8.ttf",
+      "fallback": "fonts/LXGWWenKai-Regular.ttf",
+      "seed": 12,
+      "metrics": ["render_ok", "line_deviation", "missing_rate", "pages", "page_estimate_error"],
+      "text_repetitions": 5,
+      "min_pages": 2
+    },
+    {
+      "id": "math__fallback_symbols",
+      "title": "公式符号 · 缺字回退是否生效",
+      "text": "验证符号：∂p/∂V 与 ∂²p/∂V²；x² + y² = r²；m³/kg；ω=0.345；∑α·β；√2；∫f dx；ΔH；≈ ≤ ≥ ≠ ± ∞",
+      "paper": "papers/a4_lined.json",
+      "font": "fonts/JasonHandwriting8.ttf",
+      "fallback": "fonts/LXGWWenKai-Regular.ttf",
+      "seed": 13,
+      "metrics": ["render_ok", "missing_rate", "fallback_fired"],
+      "expect_pages": 1
+    },
+    {
+      "id": "paper__grid",
+      "title": "方格纸 · 一格一字",
+      "text": "永和九年岁在癸丑暮春之初会于会稽山阴之兰亭修禊事也群贤毕至少长咸集",
+      "paper": "papers/a4_grid.json",
+      "font": "fonts/JasonHandwriting8.ttf",
+      "fallback": "fonts/LXGWWenKai-Regular.ttf",
+      "seed": 14,
+      "layout": "grid",
+      "font_size": 48,
+      "word_spacing": 8,
+      "metrics": ["render_ok", "pages"],
+      "expect_pages": 1
+    },
+    {
+      "id": "determinism__same_seed",
+      "title": "同 seed 复现 · PNG 逐字节一致",
+      "text": "同一段文字、同一个种子，两次渲染的结果应当逐字节相同。",
+      "paper": "papers/a4_lined.json",
+      "font": "fonts/JasonHandwriting8.ttf",
+      "fallback": "fonts/LXGWWenKai-Regular.ttf",
+      "seed": 15,
+      "metrics": ["render_ok", "determinism"],
+      "expect_pages": 1
+    },
+    {
+      "id": "preset__effect_layer",
+      "title": "命名预设 · 效果层（需 numpy + opencv）",
+      "text": "宿舍台灯下的作业，纸有点透字，装订侧有阴影。",
+      "paper": "papers/a4_lined.json",
+      "preset": "normal_homework",
+      "seed": 16,
+      "requires": ["numpy", "cv2"],
+      "metrics": ["render_ok", "capture_style", "pages"],
+      "expect_capture_style": "dorm_photo",
+      "expect_pages": 1
+    }
+  ]
+}

@@ -1,0 +1,216 @@
+{
+  "schema": 1,
+  "updated": "2026-11-09",
+  "note": "本清单区分两类字体：随仓库分发的（redistributable=true，附许可副本）与仅记录元数据的（redistributable=false，仓库不含文件副本，由使用者自备）。scripts/fetch_fonts.py 按本清单校验/提示。",
+  "bundled_dir": "fonts/",
+  "licenses_dir": "fonts/licenses/",
+  "fonts": [
+    {
+      "id": "chillzhuo",
+      "display": "寒蝉手拙体",
+      "family": "ChillZhuo",
+      "file": "fonts/ChillZhuo.ttf",
+      "bytes": 5273148,
+      "sha256": "2225136317D7A9A4859004D240C037FD419D9D1D875DD78AAB807C0826F8A21D",
+      "version": "Version 2.500",
+      "style": "手写（拙趣）",
+      "redistributable": true,
+      "license": "作者自定义免费授权：免费授权全社会使用（包括商用）",
+      "license_files": [
+        "fonts/licenses/FONT-LICENSE-ChillZhuo.md"
+      ],
+      "obligations": [
+        "不得删除字体内嵌版权声明（© 2019 Chill Type. All Rights Reserved.）",
+        "随包附带许可副本",
+        "署名：寒蝉字型 ChillType / Warren2060",
+        "不得改名后发布（上游「修改与衍生」为待释明，故不做任何字形修改）"
+      ],
+      "attribution": "寒蝉手拙体 ChillZhuo © 2019 Chill Type（寒蝉字型 / https://github.com/Warren2060）",
+      "source": "https://github.com/Warren2060/ChillShouZhuo",
+      "reserved_names": [
+        "ChillZhuo",
+        "寒蝉手拙体"
+      ]
+    },
+    {
+      "id": "lxgw-wenkai",
+      "display": "霞鹜文楷",
+      "family": "LXGW WenKai",
+      "file": "fonts/LXGWWenKai-Regular.ttf",
+      "bytes": 25928940,
+      "sha256": "2D73EEA94AD808999D90C0000C239A84A33B09D4BC6AB6C5B8BBF1EDA8A7FC8B",
+      "version": "Regular（master 分支 fonts/TTF）",
+      "style": "楷体（教科书体，接近手写）",
+      "redistributable": true,
+      "license": "SIL Open Font License 1.1",
+      "license_files": [
+        "fonts/licenses/OFL-1.1-LXGWWenKai.txt"
+      ],
+      "obligations": [
+        "再分发须附带 OFL 1.1 全文与版权声明",
+        "禁止单独出售字体文件",
+        "不得使用保留名「霞鹜」「霞鶩」「落霞孤鹜」「落霞孤鶩」「LXGW」命名衍生字体（本项目原样分发、未修改）"
+      ],
+      "attribution": "LXGW WenKai / 霞鹜文楷 © 2021-2026 LXGW；基于 Fontworks Klee One（SIL OFL 1.1）",
+      "source": "https://github.com/lxgw/LxgwWenKai",
+      "reserved_names": [
+        "霞鹜",
+        "霞鶩",
+        "落霞孤鹜",
+        "落霞孤鶩",
+        "LXGW"
+      ]
+    },
+    {
+      "id": "qingsong-8",
+      "display": "清松手写体 8（随性）",
+      "family": "JasonHandwriting8",
+      "file": "fonts/JasonHandwriting8.ttf",
+      "bytes": 8030664,
+      "sha256": "1437DE4A5FEE29A5C6B43450DF56E734AF9CDDB5B3A68D236CF5F42BE178C93F",
+      "version": "Version 1.00",
+      "style": "手写（随性，最像学生笔迹）",
+      "redistributable": true,
+      "license": "SIL Open Font License 1.1",
+      "license_files": [
+        "fonts/licenses/OFL-1.1-JasonHandwriting.txt"
+      ],
+      "obligations": [
+        "再分发须附带 OFL 1.1 全文与字体内嵌版权声明",
+        "禁止单独出售字体文件",
+        "不得使用原字体名称（清松手寫體 / JasonHandwriting）命名衍生字体"
+      ],
+      "attribution": "清松手写体 8 © Copyright 2024，游清松 Jason（Yu Ching Sung），SIL OFL 1.1",
+      "source": "https://github.com/jasonhandwriting/JasonHandwriting",
+      "reserved_names": [
+        "JasonHandwriting8",
+        "清松手寫體"
+      ],
+      "glyph_gaps": "实测为空白字形（有 bbox 无墨迹）：∂ ² ³ ⁰ ·。中文常用字完整。配 --fallback-font 使用。"
+    },
+    {
+      "id": "qingsong-9",
+      "display": "清松手写体 9（文青）",
+      "family": "JasonHandwriting9",
+      "file": "fonts/JasonHandwriting9.ttf",
+      "bytes": 8379644,
+      "sha256": "B50728E2C7442A76A661C4D43C8EC22142E8EDC83909A9D40B7C25D04BD04CF5",
+      "version": "Version 1.00",
+      "style": "手写（文青，略工整）",
+      "redistributable": true,
+      "license": "SIL Open Font License 1.1",
+      "license_files": [
+        "fonts/licenses/OFL-1.1-JasonHandwriting.txt"
+      ],
+      "obligations": [
+        "再分发须附带 OFL 1.1 全文与字体内嵌版权声明",
+        "禁止单独出售字体文件",
+        "不得使用原字体名称（清松手寫體 / JasonHandwriting）命名衍生字体"
+      ],
+      "attribution": "清松手写体 9 © Copyright 2025，游清松 Jason（Yu Ching Sung），SIL OFL 1.1",
+      "source": "https://github.com/jasonhandwriting/JasonHandwriting",
+      "reserved_names": [
+        "JasonHandwriting9",
+        "清松手寫體"
+      ],
+      "glyph_gaps": "同 8：∂ ² ³ ⁰ · 为空白字形，需 --fallback-font。"
+    },
+    {
+      "id": "yozai",
+      "display": "悠哉字体 Yozai",
+      "family": "Yozai",
+      "file": "fonts/Yozai-Regular.ttf",
+      "bytes": 15605374,
+      "sha256": "25071998A0FE6A72F54C235E714986D259633E5FF670B1A2B5E264387F3316AC",
+      "version": "Version 0.868 (2025-09-12)",
+      "style": "手写楷体（圆润、结构宽松），源自 YozFont",
+      "redistributable": true,
+      "bundled": true,
+      "license": "SIL Open Font License 1.1",
+      "license_files": [
+        "fonts/licenses/OFL-1.1-Yozai.txt"
+      ],
+      "obligations": [
+        "再分发须附带 OFL 1.1 全文",
+        "禁止单独出售字体文件",
+        "保留名称「悠哉」「Yozai」不得用于衍生字体命名"
+      ],
+      "attribution": "悠哉字体 Yozai © 2020, 2024 LXGW；Original Font Data © Y.OzVox；SIL OFL 1.1",
+      "source": "https://github.com/lxgw/yozai-font",
+      "reserved_names": [
+        "Yozai",
+        "悠哉"
+      ],
+      "note": "随包提供原版 Regular 字重及 OFL 1.1 许可副本。",
+      "glyph_gaps": "实测缺（不可用字形）："
+    },
+    {
+      "id": "yiqi-handwriting",
+      "display": "义启手写体",
+      "family": "iekie shouxieti",
+      "file": null,
+      "bytes": 3327616,
+      "sha256": "83DF7A8F6384580AAC3155555D19B92138FC65CB2938D315479DA3C0DA5AFBDA",
+      "version": "Version 5.09",
+      "style": "手写",
+      "redistributable": false,
+      "license": "商业字库",
+      "copyright_embedded": "Copyright(c) Shanghai Yiqi Information Technology Co.,Ltd",
+      "trademark_embedded": "Trademark of iekie",
+      "reason": "权利人授予的是「使用」，未授予再分发；随公开仓库分发字体副本超出该范围。",
+      "source": "https://fontru.com/fonts/detail/86c77cd1666741d0befe85aa74011a99.html",
+      "local_only": true
+    },
+    {
+      "id": "yunyan",
+      "display": "云烟体",
+      "family": "YYT",
+      "file": null,
+      "bytes": 6648576,
+      "sha256": "E146E6618107248983DB8DFE87BE1E79EA21B2E3702F839BC5AE10329D84CBDF",
+      "version": "Version 1.00 (2017-12-19)",
+      "style": "手写",
+      "redistributable": false,
+      "license": "个人非商业使用",
+      "copyright_embedded": "2017 ?（name 表内为残缺字节）",
+      "designer_embedded": "WDZK（文道字库）",
+      "reason": "授权文本为「付费下载仅限个人非商业用途」，仅覆盖使用，未覆盖再分发。",
+      "source": "https://www.zhaozi.cn/html/fonts/china/wendao/2020-07-20/26767.html",
+      "local_only": true
+    },
+    {
+      "id": "liguofu",
+      "display": "李国夫手写体",
+      "family": "liguofu",
+      "file": null,
+      "bytes": 3477784,
+      "sha256": "990667A527A9A725607CE965E529199464E47236664137E653C96301039D05F3",
+      "version": "Version 1.00",
+      "style": "手写",
+      "redistributable": false,
+      "license": "个人学习免费",
+      "copyright_embedded": "TAKEZOU",
+      "trademark_embedded": "liguofu",
+      "reason": "站点声明「仅限个人学习，商业用途请自行联系购买版权」，且注明「网络收集，本站不享有任何版权」——无主体可授予再分发。",
+      "glyph_gaps": "实测渲染为空白字形（getbbox 有值但无墨迹，不是豆腐块）：∂ ² ³ ⁰ ·。渲染前必须替换——∂→d、²→^2、³→^3、⁰→°、·→空格。以下正常：Ω ω Σ φ γ × ÷ ≈ ≤ ≥ √ ∫ Δ ∞ ° ^。",
+      "source": "https://www.zitijia.com/i/261825100188240953.html",
+      "local_only": true
+    },
+    {
+      "id": "qingye-handwriting",
+      "display": "青叶手写体",
+      "family": "QYSXT",
+      "file": null,
+      "bytes": 3031176,
+      "sha256": "F58D3AD88E108D70E9083490E32AAD1284143F2C9FC1548407BFC8AC56C2383D",
+      "version": "Version 1.00",
+      "style": "手写",
+      "redistributable": false,
+      "license": "商业字库",
+      "copyright_embedded": "Copyright(c) Shenzhen YiPin Information Technology Co., Ltd",
+      "reason": "企业字库，站点声明「仅限个人学习欣赏，商业用途请自行联系购买版权」；未授予再分发。",
+      "source": "https://www.zitidao.com/thread-2057.htm",
+      "local_only": true
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+ "size": [
+  2480,
+  3508
+ ],
+ "image": "cqupt_straight.png",
+ "line_spacing": 127,
+ "top_margin": 307,
+ "left_margin": 96,
+ "right_margin": 150,
+ "bottom_margin": 300,
+ "style": "lined",
+ "font_size": 70,
+ "word_spacing": 2,
+ "first_line_y": 430
+}

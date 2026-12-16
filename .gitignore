@@ -1,0 +1,38 @@
+# Python
+.venv/
+.venv-probe/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# 本地字体（版权自备，不进仓库）
+fonts/local/*
+!fonts/local/.gitkeep
+
+# 运行输出
+out/
+/output/
+*.log
+/tests/out_*/
+/tests/verify_log.txt
+/tests/preview_contact_sheet.png
+/tests/docx_with_image.json
+/tests/image_only.pdf
+/tests/input_*.docx
+/tests/input_*.md
+/tests/input_*.txt
+/tests/paper_3024x3342_lined.*
+/tests/txt.json
+/.agents/skills/handwriting/
+/.claude/skills/handwriting/
+/.dsh/skills/handwriting/
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# 大文件：如需在 GitHub 分发字体，用 Release 附件而不是仓库文件（见 DEPLOY.md）
+# 效果评测的渲染产物（font_matrix.py --save 可重建）
+evals/out/

@@ -1,0 +1,34 @@
+MIT License
+
+Copyright (c) 2026 handwriting-skill contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+本许可仅覆盖本仓库的**代码与文档**（scripts/、tests/、papers/ 的生成逻辑、
+各 .md 文件）。
+
+**字体文件不在本许可范围内**，各自适用其原始许可：
+- fonts/JasonHandwriting8.ttf、fonts/JasonHandwriting9.ttf —— SIL Open Font License 1.1
+- fonts/LXGWWenKai-Regular.ttf —— SIL Open Font License 1.1
+- fonts/ChillZhuo.ttf —— 作者自定义「免费授权全社会使用（包括商用）」
+
+详见 THIRD_PARTY_NOTICES.md 与 fonts/fonts.manifest.json。
+渲染引擎 handright 8.0.0 为 BSD-3-Clause，经 pip 安装、未随本仓库分发。

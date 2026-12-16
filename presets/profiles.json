@@ -1,0 +1,55 @@
+{
+  "photo_font_pool": {
+    "S": [
+      "JasonHandwriting8.ttf",
+      "local/李国夫手写体.ttf",
+      "local/云烟体.ttf",
+      "local/青叶手写体.ttf"
+    ]
+  },
+  "careful_student": {
+    "font": "JasonHandwriting9.ttf",
+    "line_spacing_sigma": 0.5,
+    "font_size_sigma": 0.35,
+    "word_spacing_sigma": 0.25,
+    "perturb_x_sigma": 0.4,
+    "perturb_y_sigma": 0.5,
+    "perturb_theta_sigma": 0.018,
+    "line_end_squeeze": true,
+    "script_notation": true,
+    "fatigue_start": 0.08,
+    "fatigue_gain": 0.04,
+    "capture_style": "cam_scanner"
+  },
+  "rush_ddl": {
+    "font": "JasonHandwriting8.ttf",
+    "line_spacing_sigma": 2.2,
+    "font_size_sigma": 1.5,
+    "word_spacing_sigma": 1.65,
+    "perturb_x_sigma": 1.6,
+    "perturb_y_sigma": 1.7,
+    "perturb_theta_sigma": 0.105,
+    "line_end_squeeze": true,
+    "stroke_ligatures": true,
+    "script_notation": true,
+    "fatigue_start": 0.62,
+    "scratch_markup": true,
+    "fatigue_gain": 0.25,
+    "scratch_rate": 0.015,
+    "gutter_side": "left",
+    "capture_style": "dorm_photo"
+  },
+  "normal_homework": {
+    "font": "JasonHandwriting8.ttf",
+    "line_end_squeeze": true,
+    "stroke_ligatures": true,
+    "script_notation": true,
+    "scratch_markup": true,
+    "enable_bleed_through": true,
+    "fatigue_start": 0.35,
+    "fatigue_gain": 0.22,
+    "gutter_side": "left",
+    "photo_lighting": "natural",
+    "capture_style": "dorm_photo"
+  }
+}

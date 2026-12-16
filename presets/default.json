@@ -1,0 +1,15 @@
+{
+  "font_size": 56,
+  "line_spacing": 84,
+  "left_margin": 280,
+  "top_margin": 280,
+  "right_margin": 224,
+  "bottom_margin": 224,
+  "word_spacing": 2,
+  "line_spacing_sigma": 2.0,
+  "font_size_sigma": 1.0,
+  "word_spacing_sigma": 1.0,
+  "perturb_x_sigma": 1.5,
+  "perturb_y_sigma": 1.5,
+  "perturb_theta_sigma": 0.05
+}

@@ -1,0 +1,27 @@
+# 换行符：让 git 自动判断文本，Windows 检出 CRLF、仓库内统一 LF
+* text=auto
+
+# 显式文本（跨平台必须一致）
+*.md      text eol=lf
+*.py      text eol=lf
+*.json    text eol=lf
+*.txt     text eol=lf
+*.yml     text eol=lf
+*.yaml    text eol=lf
+*.cfg     text eol=lf
+*.toml    text eol=lf
+
+# 二进制：禁止任何换行符转换与 diff（否则 ttf/png 会被改坏）
+*.ttf     binary
+*.otf     binary
+*.ttc     binary
+*.png     binary
+*.jpg     binary
+*.jpeg    binary
+*.pdf     binary
+*.zip     binary
+*.pyz     binary
+
+# GitHub 语言统计：别把字体算进去
+fonts/*.ttf linguist-vendored
+fonts/*.otf linguist-vendored

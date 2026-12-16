@@ -1,0 +1,3 @@
+# Optional camera, bleed-through and gutter effects. Install after the base runtime.
+numpy>=1.24,<3
+opencv-python-headless>=4.10,<6
