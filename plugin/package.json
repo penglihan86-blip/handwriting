@@ -1,0 +1,69 @@
+{
+  "name": "local-handwriting",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "lib/index.js",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "dsh": ">=0.2.1-rc.2 <0.4.0-0"
+  },
+  "dshGo": {
+    "v": 1,
+    "title": {
+      "zh": "手写稿",
+      "en": "Handwriting"
+    },
+    "icon": "write",
+    "assets": "./assets",
+    "capabilities": [
+      "files"
+    ],
+    "contributes": {
+      "composer.tools": [
+        {
+          "id": "writer",
+          "label": {
+            "zh": "手写稿",
+            "en": "Write"
+          },
+          "icon": "write",
+          "panel": "handwrite"
+        }
+      ],
+      "panels": [
+        {
+          "id": "handwrite",
+          "title": {
+            "zh": "手写稿生成",
+            "en": "Handwriting"
+          },
+          "icon": "write",
+          "placement": [
+            "chat.panel",
+            "features",
+            "session.tab"
+          ]
+        }
+      ],
+      "composer.actions": [
+        {
+          "id": "grab",
+          "label": {
+            "zh": "带入手写",
+            "en": "Grab"
+          },
+          "icon": "write"
+        }
+      ]
+    },
+    "wants": [
+      "clipboard",
+      "draft"
+    ]
+  }
+}

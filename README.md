@@ -75,3 +75,16 @@ Python Agent 可以注册 `scripts.handwriting_tool.HANDWRITING_TOOL`，入口�
 ## 许可
 
 项目代码采用 [MIT 许可](LICENSE)。字体沿用各自的许可。寒蝉手拙体 ChillZhuo © 2019 Chill Type（寒蝉字型 / Warren2060）。[第三方许可与来源](THIRD_PARTY_NOTICES.md)
+
+---
+
+## DSH-Go 插件：local-handwriting
+
+`plugin/` 目录是同机安装的 dsh-go 原生插件 `local-handwriting` 源码：
+
+- `plugin/lib/pipeline.py`：照片找线 → handright 渲染 → 笔画粗细归一 → 合成 PDF（含照片自动去斜）
+- `plugin/lib/selfcheck.py`：生成后自检（压线 / 离线太远 / 空白页 / 缺字 / 横线）
+- `plugin/lib/index.js`：dsh-go 原生面板（字体、粗细、输出格式、纸张上传）
+- `plugin/package.json`、`plugin/cordis.patch.yml`：插件清单与加载配置
+
+实拍答题纸照片的逐行贴合规则见 `references/answer-sheet-photo.md`。

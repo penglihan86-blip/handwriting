@@ -1,0 +1,16 @@
+{
+ "size": [
+  2480,
+  3508
+ ],
+ "image": "paper_a4.png",
+ "line_spacing": 127,
+ "top_margin": 300,
+ "left_margin": 130,
+ "right_margin": 130,
+ "bottom_margin": 200,
+ "style": "lined",
+ "font_size": 70,
+ "word_spacing": 2,
+ "first_line_y": 300
+}
