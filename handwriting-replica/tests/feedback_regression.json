@@ -1,0 +1,47 @@
+{
+  "generated_at": "2026-12-17T20:09:19+08:00",
+  "method": "temporary profile copy; add bounded feedback delta via update_profile.apply_feedback; regenerate same input/seed; delete copy",
+  "history_before": 7,
+  "history_after": 8,
+  "before": {
+    "base_char_height_px": 57.0,
+    "base_char_width_px": 47.0,
+    "feedback_overrides": {
+      "cursive_delta": 0.0,
+      "stroke_gain": 0.0,
+      "char_scale_delta": 0.0,
+      "spacing_delta": 0.0,
+      "line_pitch_delta": 0.0,
+      "rotation_delta": 0.0,
+      "variation_delta": 0.0
+    }
+  },
+  "after": {
+    "base_char_height_px": 58.71,
+    "base_char_width_px": 48.41,
+    "feedback_overrides": {
+      "cursive_delta": 0.0,
+      "stroke_gain": 0.0,
+      "char_scale_delta": 0.03,
+      "spacing_delta": 0.0,
+      "line_pitch_delta": 0.0,
+      "rotation_delta": 0.0,
+      "variation_delta": 0.0
+    }
+  },
+  "new_entry": {
+    "id": "F0008",
+    "created_at": "2026-12-17T20:09:18+08:00",
+    "issue": "回归测试：希望下一张略放大字体",
+    "correction": "将字高/字宽同步增加3%",
+    "parameter": "char_scale_delta",
+    "delta": 0.03,
+    "source": "regression_test",
+    "status": "applied_to_next_generation"
+  },
+  "integrity_before_after": [
+    true,
+    true
+  ],
+  "ok": true
+}

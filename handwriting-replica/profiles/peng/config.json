@@ -1,0 +1,346 @@
+{
+  "schema_version": 1,
+  "profile_id": "peng",
+  "display_name": "peng",
+  "raw_policy": "All nine real originals under raw/ are byte-identical read-only copies. The excluded old generated preview is not in raw/. Nothing in generation writes to raw/.",
+  "source_priority": [
+    "source-01",
+    "source-02",
+    "source-03",
+    "source-04",
+    "source-05",
+    "source-06",
+    "source-07",
+    "source-08",
+    "source-09"
+  ],
+  "layout_metric_sources": [
+    "source-01",
+    "source-02",
+    "source-03"
+  ],
+  "samples": [
+    {
+      "id": "source-01",
+      "raw": "raw/source-01.jpg",
+      "original_name": "2026.12.06_17.52.04.jpg",
+      "kind": "plain_rule_essay",
+      "roi": [
+        185,
+        420,
+        1600,
+        2500
+      ],
+      "name_regions": [
+        {
+          "label": "彭锂瀚",
+          "orientation": "vertical",
+          "verified": true,
+          "chars": [
+            {
+              "ch": "彭",
+              "box": [
+                [
+                  24,
+                  1442
+                ],
+                [
+                  146,
+                  1442
+                ],
+                [
+                  146,
+                  1512
+                ],
+                [
+                  24,
+                  1512
+                ]
+              ]
+            },
+            {
+              "ch": "锂",
+              "box": [
+                [
+                  24,
+                  1522
+                ],
+                [
+                  146,
+                  1522
+                ],
+                [
+                  146,
+                  1588
+                ],
+                [
+                  24,
+                  1588
+                ]
+              ]
+            },
+            {
+              "ch": "瀚",
+              "box": [
+                [
+                  24,
+                  1588
+                ],
+                [
+                  146,
+                  1588
+                ],
+                [
+                  146,
+                  1653
+                ],
+                [
+                  24,
+                  1653
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "source-02",
+      "raw": "raw/source-02.jpg",
+      "original_name": "2026.12.06_17.52.12.jpg",
+      "kind": "plain_rule_essay",
+      "roi": [
+        20,
+        60,
+        1660,
+        2500
+      ],
+      "name_regions": []
+    },
+    {
+      "id": "source-03",
+      "raw": "raw/source-03.jpg",
+      "original_name": "2026.12.06_17.52.18.jpg",
+      "kind": "plain_rule_essay",
+      "roi": [
+        20,
+        80,
+        1665,
+        2300
+      ],
+      "name_regions": []
+    },
+    {
+      "id": "source-04",
+      "raw": "raw/source-04.jpg",
+      "original_name": "IMG_20261203_161853.jpg",
+      "kind": "red_rule_course_paper",
+      "roi": [
+        30,
+        500,
+        2710,
+        3790
+      ],
+      "name_regions": [
+        {
+          "label": "彭锂瀚",
+          "orientation": "horizontal",
+          "verified": true,
+          "chars": [
+            {
+              "ch": "彭",
+              "box": [
+                [
+                  115,
+                  118
+                ],
+                [
+                  207,
+                  118
+                ],
+                [
+                  207,
+                  219
+                ],
+                [
+                  115,
+                  219
+                ]
+              ]
+            },
+            {
+              "ch": "锂",
+              "box": [
+                [
+                  207,
+                  118
+                ],
+                [
+                  308,
+                  118
+                ],
+                [
+                  308,
+                  219
+                ],
+                [
+                  207,
+                  219
+                ]
+              ]
+            },
+            {
+              "ch": "瀚",
+              "box": [
+                [
+                  308,
+                  118
+                ],
+                [
+                  412,
+                  118
+                ],
+                [
+                  412,
+                  219
+                ],
+                [
+                  308,
+                  219
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "source-05",
+      "raw": "raw/source-05.jpg",
+      "original_name": "IMG_20261203_161900.jpg",
+      "kind": "red_rule_course_paper",
+      "roi": [
+        20,
+        520,
+        2710,
+        3760
+      ],
+      "name_regions": []
+    },
+    {
+      "id": "source-06",
+      "raw": "raw/source-06.png",
+      "original_name": "codex-clipboard-fd61635b-405c-4e0d-acef-a622b38a60e6.png",
+      "kind": "physics_notes",
+      "roi": [
+        170,
+        430,
+        2660,
+        3420
+      ],
+      "name_regions": []
+    },
+    {
+      "id": "source-07",
+      "raw": "raw/source-07.png",
+      "original_name": "codex-clipboard-797791a2-2411-45fb-9d1e-3a45b735bfe1.png",
+      "kind": "physics_notes",
+      "roi": [
+        180,
+        180,
+        2700,
+        4020
+      ],
+      "name_regions": []
+    },
+    {
+      "id": "source-08",
+      "raw": "raw/source-08.png",
+      "original_name": "codex-clipboard-f7862379-705b-448b-9e51-af4225df202a.png",
+      "kind": "physics_notes",
+      "roi": [
+        180,
+        150,
+        2650,
+        3880
+      ],
+      "name_regions": []
+    },
+    {
+      "id": "source-09",
+      "raw": "raw/source-09.png",
+      "original_name": "codex-clipboard-c5e17ba5-0600-419a-9a73-543c2c2df614.png",
+      "kind": "physics_notes",
+      "roi": [
+        55,
+        120,
+        2640,
+        3300
+      ],
+      "name_regions": []
+    }
+  ],
+  "ocr_sources": {
+    "supervised_lines": "ocr/v5",
+    "fallback_lines": "ocr/v6_full",
+    "curated_transcripts": "annotations/curated_transcripts.json"
+  },
+  "extraction": {
+    "line_peak_sigma_ratio": 0.0037,
+    "line_peak_distance_ratio": 0.0345,
+    "line_peak_prominence": 8.0,
+    "minimum_component_area_ratio": 2.5e-06,
+    "minimum_component_area_floor": 4,
+    "alpha_high_margin": 62,
+    "alpha_low_fraction": 0.64
+  },
+  "generation_defaults": {
+    "extract_upscale": 2.0,
+    "fit_max_height_ratio": 0.96,
+    "fit_max_width_ratio": 1.08,
+    "max_rotation_deg": 1.9,
+    "random_scale_range": [
+      0.975,
+      1.035
+    ],
+    "font_candidates": [
+      "STXINGKA.TTF",
+      "simkai.ttf",
+      "STFANGSO.TTF"
+    ],
+    "cursive_candidates": [
+      "STXINGKA.TTF",
+      "simkai.ttf"
+    ],
+    "regular_candidates": [
+      "simkai.ttf",
+      "STFANGSO.TTF"
+    ],
+    "paper_rgb": [
+      246,
+      244,
+      236
+    ],
+    "rule_rgb": [
+      190,
+      184,
+      170
+    ],
+    "num_variants": 3,
+    "stroke_model": "personal_v2_conditional_stroke_model",
+    "printed_font_fallback_enabled": false,
+    "forbidden_visible_fonts": [
+      "STXINGKA.TTF",
+      "simkai.ttf",
+      "STFANGSO.TTF"
+    ]
+  },
+  "excluded_user_assets": [
+    {
+      "name": "codex-clipboard-c34e0128-c20e-4ca4-803e-4128e8ca70fc.png",
+      "sha256": "ef93a7c5228175457fd6cdfa0051deb767a45179cc47c1198a364a4da91dff47",
+      "reason": "user-marked old generated output reference; never ingest as training data"
+    }
+  ],
+  "pipeline_revision": "v2-no-printed-fallback-20261217"
+}

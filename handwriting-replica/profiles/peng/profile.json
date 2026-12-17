@@ -1,0 +1,388 @@
+{
+  "profile_id": "peng",
+  "display_name": "peng",
+  "schema_version": 2,
+  "measurement_status": "measured",
+  "sample_count": 9,
+  "generated_at": "2026-12-17T20:32:50+08:00",
+  "raw_policy": "All nine real originals under raw/ are byte-identical read-only copies. The excluded old generated preview is not in raw/. Nothing in generation writes to raw/.",
+  "calibrated_from": {
+    "raw_samples": 9,
+    "real_glyph_variants_total": 3718,
+    "real_glyph_variants_accepted": 1487,
+    "unique_accepted_characters": 484,
+    "feature_glyphs": 1441
+  },
+  "measured": {
+    "character": {
+      "width_height_ratio": {
+        "n": 1441,
+        "median": 0.891,
+        "p10": 0.632,
+        "p25": 0.753,
+        "p75": 1.012,
+        "p90": 1.122,
+        "mean": 0.892,
+        "min": 0.446,
+        "max": 5.0
+      },
+      "rotation_degrees_line_slope": {
+        "n": 81,
+        "median": 0.0,
+        "p10": -1.798,
+        "p25": -0.764,
+        "p75": 0.708,
+        "p90": 1.888,
+        "mean": -0.156,
+        "min": -7.696,
+        "max": 3.294
+      },
+      "per_source_line_slope": {
+        "source-01": {
+          "n": 24,
+          "median": 0.0,
+          "p10": -4.087,
+          "p25": -1.787,
+          "p75": 1.325,
+          "p90": 2.228,
+          "mean": -0.596,
+          "min": -7.696,
+          "max": 2.936
+        },
+        "source-02": {
+          "n": 32,
+          "median": -0.42,
+          "p10": -0.959,
+          "p25": -0.667,
+          "p75": 0.137,
+          "p90": 0.488,
+          "mean": -0.3,
+          "min": -1.899,
+          "max": 1.145
+        },
+        "source-03": {
+          "n": 25,
+          "median": 0.508,
+          "p10": -1.244,
+          "p25": 0.098,
+          "p75": 0.831,
+          "p90": 2.294,
+          "mean": 0.452,
+          "min": -2.45,
+          "max": 3.294
+        }
+      },
+      "height_scale": {
+        "n": 1441,
+        "median": 1.0,
+        "p10": 0.812,
+        "p25": 0.9,
+        "p75": 1.134,
+        "p90": 1.316,
+        "mean": 1.03,
+        "min": 0.122,
+        "max": 1.554
+      },
+      "width_scale": {
+        "n": 1441,
+        "median": 1.0,
+        "p10": 0.854,
+        "p25": 0.929,
+        "p75": 1.064,
+        "p90": 1.132,
+        "mean": 0.998,
+        "min": 0.542,
+        "max": 2.146
+      },
+      "baseline_offset_ratio": {
+        "n": 1435,
+        "median": 0.04,
+        "p10": -0.073,
+        "p25": -0.009,
+        "p75": 0.09,
+        "p90": 0.129,
+        "mean": 0.035,
+        "min": -0.293,
+        "max": 0.259
+      },
+      "stroke_width_ratio": {
+        "n": 1441,
+        "median": 0.071,
+        "p10": 0.053,
+        "p25": 0.062,
+        "p75": 0.079,
+        "p90": 0.086,
+        "mean": 0.072,
+        "min": 0.036,
+        "max": 0.572
+      },
+      "glyph_slant_deg": {
+        "n": 1441,
+        "median": -1.667,
+        "p10": -12.784,
+        "p25": -7.393,
+        "p75": 4.445,
+        "p90": 9.303,
+        "mean": -1.842,
+        "min": -83.558,
+        "max": 65.722
+      }
+    },
+    "structure": {
+      "ink_density": {
+        "n": 1441,
+        "median": 0.283,
+        "p10": 0.189,
+        "p25": 0.23,
+        "p75": 0.332,
+        "p90": 0.368,
+        "mean": 0.282,
+        "min": 0.066,
+        "max": 0.504
+      },
+      "skeleton_endpoints": {
+        "n": 1441,
+        "median": 10.0,
+        "p10": 6.0,
+        "p25": 8.0,
+        "p75": 12.0,
+        "p90": 14.0,
+        "mean": 10.046,
+        "min": 2.0,
+        "max": 27.0
+      },
+      "skeleton_junctions": {
+        "n": 1441,
+        "median": 32.0,
+        "p10": 14.0,
+        "p25": 22.0,
+        "p75": 43.0,
+        "p90": 54.0,
+        "mean": 33.27,
+        "min": 0.0,
+        "max": 93.0
+      },
+      "glyph_components": {
+        "n": 1441,
+        "median": 2.0,
+        "p10": 1.0,
+        "p25": 1.0,
+        "p75": 3.0,
+        "p90": 4.0,
+        "mean": 2.067,
+        "min": 1.0,
+        "max": 12.0
+      },
+      "stroke_width_px": {
+        "n": 1441,
+        "median": 4.504,
+        "p10": 3.744,
+        "p25": 4.003,
+        "p75": 5.734,
+        "p90": 6.431,
+        "mean": 4.895,
+        "min": 2.705,
+        "max": 8.27
+      }
+    },
+    "layout": {
+      "page_dimensions_px": [
+        [
+          1646,
+          2560
+        ],
+        [
+          1684,
+          2560
+        ],
+        [
+          1701,
+          2560
+        ]
+      ],
+      "character_width_px": {
+        "n": 791,
+        "median": 47.0,
+        "p10": 42.0,
+        "p25": 44.0,
+        "p75": 50.0,
+        "p90": 53.0,
+        "mean": 47.391,
+        "min": 26.0,
+        "max": 103.0
+      },
+      "character_height_px": {
+        "n": 791,
+        "median": 57.0,
+        "p10": 46.0,
+        "p25": 50.0,
+        "p75": 71.0,
+        "p90": 79.0,
+        "mean": 60.139,
+        "min": 8.0,
+        "max": 93.0
+      },
+      "line_pitch_px": {
+        "n": 3,
+        "median": 73.0,
+        "p10": 69.8,
+        "p25": 71.0,
+        "p75": 75.25,
+        "p90": 76.6,
+        "mean": 73.167,
+        "min": 69.0,
+        "max": 77.5
+      },
+      "line_height_ratio": 1.281,
+      "characters_per_line": {
+        "n": 81,
+        "median": 31.0,
+        "p10": 12.0,
+        "p25": 20.0,
+        "p75": 34.0,
+        "p90": 37.0,
+        "mean": 26.741,
+        "min": 2.0,
+        "max": 43.0
+      },
+      "character_spacing_ratio": {
+        "n": 895,
+        "median": 0.0,
+        "p10": 0.0,
+        "p25": 0.0,
+        "p75": 0.0,
+        "p90": 0.082,
+        "mean": 0.026,
+        "min": 0.0,
+        "max": 1.92
+      },
+      "ink_gap_px": {
+        "n": 895,
+        "median": 0.0,
+        "p10": 0.0,
+        "p25": 0.0,
+        "p75": 0.0,
+        "p90": 5.0,
+        "mean": 1.753,
+        "min": 0.0,
+        "max": 144.0
+      },
+      "advance_px_per_character": {
+        "n": 79,
+        "median": 44.39,
+        "p10": 42.063,
+        "p25": 42.668,
+        "p75": 46.121,
+        "p90": 47.137,
+        "mean": 44.548,
+        "min": 39.091,
+        "max": 54.679
+      },
+      "advance_ratio_to_median_width": {
+        "n": 79,
+        "median": 0.944,
+        "p10": 0.895,
+        "p25": 0.908,
+        "p75": 0.981,
+        "p90": 1.003,
+        "mean": 0.948,
+        "min": 0.832,
+        "max": 1.163
+      },
+      "paragraph_indent_chars": 2.421
+    },
+    "ink": {
+      "sample_ink_rgb": {
+        "source-01": [
+          29.0,
+          29.0,
+          28.0
+        ],
+        "source-02": [
+          43.0,
+          42.0,
+          42.0
+        ],
+        "source-03": [
+          38.0,
+          37.0,
+          37.0
+        ],
+        "source-04": [
+          30.0,
+          27.0,
+          26.0
+        ],
+        "source-05": [
+          31.0,
+          28.0,
+          27.0
+        ],
+        "source-06": [
+          18.0,
+          17.0,
+          18.0
+        ],
+        "source-07": [
+          17.0,
+          16.0,
+          17.0
+        ],
+        "source-08": [
+          20.0,
+          19.0,
+          19.0
+        ],
+        "source-09": [
+          19.0,
+          19.0,
+          19.0
+        ]
+      },
+      "median_dark_ink_rgb": [
+        29.0,
+        27.0,
+        26.0
+      ]
+    }
+  },
+  "style_defaults": {
+    "extract_upscale": 2.0,
+    "fit_max_height_ratio": 0.96,
+    "fit_max_width_ratio": 1.08,
+    "max_rotation_deg": 1.9,
+    "random_scale_range": [
+      0.975,
+      1.035
+    ],
+    "font_candidates": [
+      "STXINGKA.TTF",
+      "simkai.ttf",
+      "STFANGSO.TTF"
+    ],
+    "cursive_candidates": [
+      "STXINGKA.TTF",
+      "simkai.ttf"
+    ],
+    "regular_candidates": [
+      "simkai.ttf",
+      "STFANGSO.TTF"
+    ],
+    "paper_rgb": [
+      246,
+      244,
+      236
+    ],
+    "rule_rgb": [
+      190,
+      184,
+      170
+    ],
+    "num_variants": 3
+  },
+  "layout_calibration_sources": [
+    "source-01",
+    "source-02",
+    "source-03"
+  ]
+}

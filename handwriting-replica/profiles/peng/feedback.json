@@ -1,0 +1,117 @@
+{
+  "schema_version": 2,
+  "profile_id": "peng",
+  "description": "Issued corrections from the prior design conversation; later user feedback is appended. Real samples are never modified by feedback.",
+  "feedback_history": [
+    {
+      "id": "F0001",
+      "created_at": "2026-12-17T19:45:52+08:00",
+      "issue": "生成笔画偏粗",
+      "correction": "降低笔画宽度并参考原始墨迹",
+      "parameter": "stroke_gain=-0.06",
+      "delta": null,
+      "source": "imported_from_conversation",
+      "status": "recorded"
+    },
+    {
+      "id": "F0002",
+      "created_at": "2026-12-17T19:45:52+08:00",
+      "issue": "字间距过于均匀",
+      "correction": "根据字形宽度和上下文调整间距",
+      "parameter": "spacing_delta=+0.015",
+      "delta": null,
+      "source": "imported_from_conversation",
+      "status": "recorded"
+    },
+    {
+      "id": "F0003",
+      "created_at": "2026-12-17T19:45:52+08:00",
+      "issue": "字迹过于工整",
+      "correction": "增加自然字高差异和结构变化",
+      "parameter": "variation_delta=+0.20",
+      "delta": null,
+      "source": "imported_from_conversation",
+      "status": "recorded"
+    },
+    {
+      "id": "F0004",
+      "created_at": "2026-12-17T19:45:52+08:00",
+      "issue": "缺少行书感",
+      "correction": "增加单字内部自然连笔",
+      "parameter": "cursive_delta=+0.10",
+      "delta": null,
+      "source": "imported_from_conversation",
+      "status": "recorded"
+    },
+    {
+      "id": "F0005",
+      "created_at": "2026-12-17T19:45:52+08:00",
+      "issue": "字与字之间的牵线过于刻意",
+      "correction": "降低跨字连笔频率",
+      "parameter": "cursive_delta=-0.08",
+      "delta": null,
+      "source": "imported_from_conversation",
+      "status": "recorded"
+    },
+    {
+      "id": "F0006",
+      "created_at": "2026-12-17T19:45:52+08:00",
+      "issue": "相同文字重复度过高",
+      "correction": "优先使用不同真实字形版本",
+      "parameter": "variation_delta=+0.10",
+      "delta": null,
+      "source": "imported_from_conversation",
+      "status": "recorded"
+    },
+    {
+      "id": "F0007",
+      "created_at": "2026-12-17T19:45:52+08:00",
+      "issue": "长篇生成存在漏字",
+      "correction": "逐字校验原始文本与最终排版",
+      "parameter": "text_integrity=strict",
+      "delta": null,
+      "source": "imported_from_conversation",
+      "status": "recorded"
+    }
+  ],
+  "overrides": {
+    "cursive_delta": 0.0,
+    "stroke_gain": 0.0,
+    "char_scale_delta": 0.0,
+    "spacing_delta": 0.0,
+    "line_pitch_delta": 0.0,
+    "rotation_delta": 0.0,
+    "variation_delta": 0.0
+  },
+  "override_bounds": {
+    "cursive_delta": [
+      -0.3,
+      0.5
+    ],
+    "stroke_gain": [
+      -0.25,
+      0.35
+    ],
+    "char_scale_delta": [
+      -0.18,
+      0.3
+    ],
+    "spacing_delta": [
+      -0.03,
+      0.08
+    ],
+    "line_pitch_delta": [
+      -0.15,
+      0.3
+    ],
+    "rotation_delta": [
+      -0.6,
+      0.8
+    ],
+    "variation_delta": [
+      -0.4,
+      0.8
+    ]
+  },
+  "last_updated": "2026-12-17T19:45:52+08:00"
+}

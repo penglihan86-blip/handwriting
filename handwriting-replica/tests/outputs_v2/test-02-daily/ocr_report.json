@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-17T20:41:00+08:00",
+  "engine": "RapidOCR 3.10.1 / PP-OCRv5-Server (ONNX Runtime, CPU)",
+  "method": "Independent full-page OCR after rendering; punctuation-insensitive CER is primary because handwriting punctuation is naturally ambiguous.",
+  "overall": {
+    "expected_content_length": 50,
+    "observed_content_length": 50,
+    "edit_distance": 0,
+    "cer": 0.0,
+    "accuracy": 1.0,
+    "exact_match_with_punctuation_ignored": true,
+    "expected_with_punctuation_length": 52,
+    "observed_with_punctuation_length": 53,
+    "cer_with_punctuation": 0.0192,
+    "full_page_only_edit_distance": 0,
+    "full_page_only_cer": 0.0,
+    "selected_passes": [
+      "full_page"
+    ],
+    "diff_samples": []
+  },
+  "pages": [
+    {
+      "page_index": 1,
+      "png": "page-001.png",
+      "elapsed_s": 2.33,
+      "ocr_line_count": 2,
+      "ocr_raw_text": "现在你只需要操作嘉立创，将立创库里的两，个PDF文件的图复现在嘉立创软件里即可，然后用微信发给文件传输助手",
+      "selected_pass": "full_page",
+      "full_page_pass": {
+        "ocr_raw_text": "现在你只需要操作嘉立创，将立创库里的两，个PDF文件的图复现在嘉立创软件里即可，然后用微信发给文件传输助手",
+        "observed_text_normalized": "现在你只需要操作嘉立创将立创库里的两个PDF文件的图复现在嘉立创软件里即可然后用微信发给文件传输助手",
+        "edit_distance": 0,
+        "cer": 0.0,
+        "ocr_line_count": 2
+      },
+      "tight_text_crop_pass": null,
+      "multiscale_crop_passes": [],
+      "expected_text_normalized": "现在你只需要操作嘉立创将立创库里的两个PDF文件的图复现在嘉立创软件里即可然后用微信发给文件传输助手",
+      "observed_text_normalized": "现在你只需要操作嘉立创将立创库里的两个PDF文件的图复现在嘉立创软件里即可然后用微信发给文件传输助手",
+      "expected_len": 50,
+      "observed_len": 50,
+      "edit_distance": 0,
+      "cer": 0.0,
+      "diff_samples": []
+    }
+  ],
+  "rendered_page_texts": [
+    {
+      "page_index": 1,
+      "text": "现在你只需要操作嘉立创，将立创库里的两个PDF文件的图复现在嘉立创软件里即可，然后用微信发给文件传输助手"
+    }
+  ]
+}

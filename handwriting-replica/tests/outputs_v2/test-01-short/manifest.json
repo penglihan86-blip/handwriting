@@ -1,0 +1,189 @@
+{
+  "schema_version": 2,
+  "profile_id": "peng",
+  "task_name": "test-01-short",
+  "generated_at": "2026-12-17T20:40:51+08:00",
+  "input_text": "我是彭锂瀚\n",
+  "normalized_text": "我是彭锂瀚",
+  "normalized_text_sha256": "9358f8612492294a1ed01d0728fb5be151f223d7e728aaa1fcedefc74c62df44",
+  "text_integrity": {
+    "layout_characters_expected": 5,
+    "layout_characters_rendered": 5,
+    "exact_normalized_match": true,
+    "exact_with_punctuation_match": true,
+    "out_of_page_bounds": [],
+    "note": "This checks the render manifest against the input; independent OCR readability is in ocr_report.json."
+  },
+  "settings": {
+    "cursive_requested": 0.25,
+    "cursive_effective": 0.25,
+    "seed": 20261217,
+    "paper": "plain",
+    "page_mode": "auto",
+    "page_width": 1646,
+    "auto_crop": {
+      "left": 10,
+      "right": 587,
+      "new_width": 577
+    },
+    "fixed_page_height": null,
+    "base_char_height_px": 57.0,
+    "base_char_width_px": 47.0,
+    "line_pitch_px": 73.0,
+    "spacing_ratio": 0.07,
+    "indent_chars": 2.421,
+    "stroke_gain": 0.0,
+    "feedback_overrides": {
+      "cursive_delta": 0.0,
+      "stroke_gain": 0.0,
+      "char_scale_delta": 0.0,
+      "spacing_delta": 0.0,
+      "line_pitch_delta": 0.0,
+      "rotation_delta": 0.0,
+      "variation_delta": 0.0
+    }
+  },
+  "glyph_coverage": {
+    "total_non_space_glyph_instances": 5,
+    "unique_non_space_characters": 5,
+    "real_instances": 5,
+    "real_instance_coverage": 1.0,
+    "real_unique_characters": 5,
+    "real_unique_coverage": 1.0,
+    "content_instances_han_alnum": 5,
+    "real_content_instances": 5,
+    "real_content_instance_coverage": 1.0,
+    "unique_content_characters_han_alnum": 5,
+    "real_unique_content_characters": 5,
+    "real_unique_content_coverage": 1.0,
+    "fallback_content_instances": 0,
+    "fallback_content_unique_characters": 0,
+    "provenance_counts": {
+      "P2_real_single": 5
+    },
+    "unseen_unique_characters": [],
+    "unseen_unique_content_characters": []
+  },
+  "style": {
+    "ligature_count": 0,
+    "ligature_edges": [],
+    "cursive_realization": "real semi-cursive variants + personal-style conditional pen-stroke model (no font rasterization) + sparse ligatures"
+  },
+  "pages": [
+    {
+      "page_index": 1,
+      "width": 577,
+      "height": 347,
+      "png": "page-001.png",
+      "ink_png": "page-001-ink.png",
+      "n_lines": 1,
+      "placements": [
+        {
+          "ch": "我",
+          "x": 120,
+          "y": 140,
+          "width": 59,
+          "height": 66,
+          "provenance": "P2_real_single",
+          "glyph_id": "source-04-L07-C022",
+          "source_id": "source-04",
+          "font": null,
+          "rotation_deg": -0.07,
+          "stroke_model": null,
+          "structure_source": null,
+          "stroke_count": null,
+          "center_offset_ratio": 0.0427
+        },
+        {
+          "ch": "是",
+          "x": 182,
+          "y": 147,
+          "width": 51,
+          "height": 60,
+          "provenance": "P2_real_single",
+          "glyph_id": "source-02-L13-C005",
+          "source_id": "source-02",
+          "font": null,
+          "rotation_deg": 1.01,
+          "stroke_model": null,
+          "structure_source": null,
+          "stroke_count": null,
+          "center_offset_ratio": 0.0517
+        },
+        {
+          "ch": "彭",
+          "x": 237,
+          "y": 139,
+          "width": 62,
+          "height": 64,
+          "provenance": "P2_real_single",
+          "glyph_id": "source-04-NAME-0",
+          "source_id": "source-04",
+          "font": null,
+          "rotation_deg": -0.4,
+          "stroke_model": null,
+          "structure_source": null,
+          "stroke_count": null,
+          "center_offset_ratio": 0.0
+        },
+        {
+          "ch": "锂",
+          "x": 302,
+          "y": 143,
+          "width": 75,
+          "height": 64,
+          "provenance": "P2_real_single",
+          "glyph_id": "source-04-NAME-1",
+          "source_id": "source-04",
+          "font": null,
+          "rotation_deg": -0.24,
+          "stroke_model": null,
+          "structure_source": null,
+          "stroke_count": null,
+          "center_offset_ratio": 0.0
+        },
+        {
+          "ch": "瀚",
+          "x": 380,
+          "y": 143,
+          "width": 76,
+          "height": 63,
+          "provenance": "P2_real_single",
+          "glyph_id": "source-04-NAME-2",
+          "source_id": "source-04",
+          "font": null,
+          "rotation_deg": 0.01,
+          "stroke_model": null,
+          "structure_source": null,
+          "stroke_count": null,
+          "center_offset_ratio": 0.0
+        }
+      ],
+      "text": "我是彭锂瀚"
+    }
+  ],
+  "outputs": {
+    "pdf": "handwriting.pdf",
+    "preview": "preview.png"
+  },
+  "timing_s": {
+    "generation": 0.94
+  },
+  "ocr": {
+    "expected_content_length": 5,
+    "observed_content_length": 5,
+    "edit_distance": 0,
+    "cer": 0.0,
+    "accuracy": 1.0,
+    "exact_match_with_punctuation_ignored": true,
+    "expected_with_punctuation_length": 5,
+    "observed_with_punctuation_length": 5,
+    "cer_with_punctuation": 0.0,
+    "full_page_only_edit_distance": 1,
+    "full_page_only_cer": 0.2,
+    "selected_passes": [
+      "tight_ink_crop_scale_1.6x"
+    ],
+    "diff_samples": []
+  }
+}

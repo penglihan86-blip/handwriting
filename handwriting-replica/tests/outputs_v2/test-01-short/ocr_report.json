@@ -1,0 +1,115 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-17T20:40:56+08:00",
+  "engine": "RapidOCR 3.10.1 / PP-OCRv5-Server (ONNX Runtime, CPU)",
+  "method": "Independent full-page OCR after rendering; punctuation-insensitive CER is primary because handwriting punctuation is naturally ambiguous.",
+  "overall": {
+    "expected_content_length": 5,
+    "observed_content_length": 5,
+    "edit_distance": 0,
+    "cer": 0.0,
+    "accuracy": 1.0,
+    "exact_match_with_punctuation_ignored": true,
+    "expected_with_punctuation_length": 5,
+    "observed_with_punctuation_length": 5,
+    "cer_with_punctuation": 0.0,
+    "full_page_only_edit_distance": 1,
+    "full_page_only_cer": 0.2,
+    "selected_passes": [
+      "tight_ink_crop_scale_1.6x"
+    ],
+    "diff_samples": []
+  },
+  "pages": [
+    {
+      "page_index": 1,
+      "png": "page-001.png",
+      "elapsed_s": 4.84,
+      "ocr_line_count": 1,
+      "ocr_raw_text": "我是彭锂瀚",
+      "selected_pass": "tight_ink_crop_scale_1.6x",
+      "full_page_pass": {
+        "ocr_raw_text": "我是彭锂",
+        "observed_text_normalized": "我是彭锂",
+        "edit_distance": 1,
+        "cer": 0.2,
+        "ocr_line_count": 1
+      },
+      "tight_text_crop_pass": {
+        "pass": "tight_ink_crop_scale_1.6x",
+        "scale": 1.6,
+        "crop_xyxy": [
+          90,
+          109,
+          486,
+          237
+        ],
+        "ocr_raw_text": "我是彭锂瀚",
+        "observed_text_normalized": "我是彭锂瀚",
+        "edit_distance": 0,
+        "cer": 0.0,
+        "ocr_line_count": 1
+      },
+      "multiscale_crop_passes": [
+        {
+          "pass": "tight_ink_crop_plus_30px",
+          "scale": 1.0,
+          "crop_xyxy": [
+            90,
+            109,
+            486,
+            237
+          ],
+          "ocr_raw_text": "我是彭锂",
+          "observed_text_normalized": "我是彭锂",
+          "edit_distance": 1,
+          "cer": 0.2,
+          "ocr_line_count": 1
+        },
+        {
+          "pass": "tight_ink_crop_scale_0.8x",
+          "scale": 0.8,
+          "crop_xyxy": [
+            90,
+            109,
+            486,
+            237
+          ],
+          "ocr_raw_text": "我是彭锂",
+          "observed_text_normalized": "我是彭锂",
+          "edit_distance": 1,
+          "cer": 0.2,
+          "ocr_line_count": 1
+        },
+        {
+          "pass": "tight_ink_crop_scale_1.6x",
+          "scale": 1.6,
+          "crop_xyxy": [
+            90,
+            109,
+            486,
+            237
+          ],
+          "ocr_raw_text": "我是彭锂瀚",
+          "observed_text_normalized": "我是彭锂瀚",
+          "edit_distance": 0,
+          "cer": 0.0,
+          "ocr_line_count": 1
+        }
+      ],
+      "expected_text_normalized": "我是彭锂瀚",
+      "observed_text_normalized": "我是彭锂瀚",
+      "expected_len": 5,
+      "observed_len": 5,
+      "edit_distance": 0,
+      "cer": 0.0,
+      "diff_samples": []
+    }
+  ],
+  "rendered_page_texts": [
+    {
+      "page_index": 1,
+      "text": "我是彭锂瀚"
+    }
+  ]
+}
